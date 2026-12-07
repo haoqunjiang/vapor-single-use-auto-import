@@ -1,0 +1,19 @@
+{
+  "name": "vapor-single-use-auto-import",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "3.6.0-rc.18"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.1.1",
+    "unplugin-vue-components": "^32.1.0",
+    "vite": "^8.4.1"
+  },
+  "packageManager": "pnpm@11.20.0"
+}
